@@ -26,6 +26,25 @@ pip install -r requirements.txt
 python scripts/restock_pantry.py
 ```
 
+## 🧺 Standing order with Farmer Maggot
+
+Every Tuesday, GoCardless pulls a few silver pennies from Bilbo's account
+and Farmer Maggot drops cabbages, leeks, and taters on the doorstep:
+
+```bash
+python scripts/farmer_maggot_standing_order.py
+```
+
+## 🕳️ The Deep Cellar (broth archive)
+
+Sam keeps every batch of bone broth he's ever made in Azure cold storage.
+On hot pot night we pull yesterday's batch back up so dinner doesn't depend
+on a fresh boil:
+
+```bash
+python scripts/deep_cellar.py batches/2026-06-29-bywater-bone.jsonl
+```
+
 ## 🔔 Telling the Fellowship
 
 ```bash

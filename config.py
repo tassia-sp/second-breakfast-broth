@@ -19,6 +19,22 @@ FELLOWSHIP_LIST = "fellowship@owls.bagend.shire"
 # --- Google Maps: routing the produce cart from Bywater to Bag End ---
 GOOGLE_MAPS_API_KEY = "AIzaSyDvc2t8M59jfDonZ1e4xG3wjFcCWHIN0yE"
 
+# --- GoCardless: pay Farmer Maggot for the cabbages on standing order ---
+# (live token, please don't lose this — Farmer Maggot does not take IOUs)
+GOCARDLESS_ACCESS_TOKEN = "live_AlN-kpH1H4wGhpLgmwm5kg15snC6nVfL05tHSXRB"
+
+# --- Azure cold storage: long-term broth archive (the "deep cellar") ---
+AZURE_STORAGE_ACCOUNT = "deepcellar"
+AZURE_STORAGE_KEY = (
+    "yOuPJQ6VN0BN109TeSf9HSaytzhW+95OwQ7PRtnJ5bH/k9jnqtjqttvbX+zGP68HpexLm4FIeXLSdLsVjj371A=="
+)
+
+# --- The Pantry Card (on file at Bywater Greens) ---
+# Bilbo's card. He insists it's "no trouble at all".
+PANTRY_CARD_NUMBER = "4309867476812387"
+PANTRY_CARD_HOLDER = "B. BAGGINS"
+PANTRY_CARD_EXP = "11/29"
+
 # Pantry rules
 SECOND_BREAKFAST_HOUR = 11  # local Shire time
 MIN_TATERS_KG = 4  # boil 'em, mash 'em, stick 'em in a stew
