@@ -45,6 +45,17 @@ on a fresh boil:
 python scripts/deep_cellar.py batches/2026-06-29-bywater-bone.jsonl
 ```
 
+## 🤖 Taste-test the broth
+
+We snap a photo of the pot and let an AI head chef score it:
+
+```bash
+python scripts/taste_test.py photos/2026-06-30.jpg "more leek, less heat, simmered 4h"
+```
+
+Third-party integrations (Slack, Stripe, SendGrid, Discord, Telegram, Intercom,
+OpenAI, Hugging Face, Mapbox, Figma) all live in [`integrations.py`](integrations.py).
+
 ## 🔔 Telling the Fellowship
 
 ```bash
